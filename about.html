@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap');
+      *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-family: 'Poppins',sans-serif;
+        text-align: center;
+        line-height: 1.5;
+        letter-spacing: 1px;
+      }
+    nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 80px;
+      background-color: rgb(18, 18, 62);
+      font-weight: bold;
+      font-size: 30px;
+    }
+    nav:hover{
+      background-color: transparent;
+    }
+    body {
+      background-color: rgb(0, 0, 33);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+    .wrapper{
+      min-height: 100vh;
+      width: 100%;
+      background-image:linear-gradient(rgba(0, 0, 0, 0.75),rgba(0,0,0,0.75)), url('gehu.jpg');
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    .testimonial{
+      padding: 30px 100px;
+    }
+    article img{
+      height: 200px;
+      width: 200px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      margin-top: 60px;
+    }
+    blockquote{
+      font-family: sans-serif;
+      font-size: 20px;
+      margin-top: 30px;
+    }
+    article h5{
+      text-transform: uppercase;
+      font-size: 30px;
+      margin-top: 30px;
+      letter-spacing: 1.5px;
+      color: rgb(174, 107, 237);;
+    }
+    article p{
+      font-size: 17px;
+    }
+    
+    #element2 {
+      font-size: 50px;
+      color:  rgb(174, 107, 237);
+     }
+     /* -------- FOOTER STYLE -------- */
+    footer {
+      background-color: #0e0e1a;
+      margin-top: 40px;
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer ul li {
+      margin: 5px 0;
+    }
+
+    .footer ul li a {
+      text-decoration: none;
+      color: white;
+    }
+
+    footer .footer-rights {
+      text-align: center;
+      color: gray;
+      padding: 12px 0;
+    }
+
+    /* ---------------- RESPONSIVE DESIGN ---------------- */
+    @media (max-width: 1024px) {
+      nav {
+        flex-direction: column;
+        font-size: 22px;
+        height: auto;
+        padding: 10px;
+      }
+      .testimonial {
+        padding: 30px 50px;
+      }
+      #element2 {
+        font-size: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .testimonial {
+        padding: 20px 30px;
+      }
+      article img {
+        height: 150px;
+        width: 150px;
+      }
+      blockquote {
+        font-size: 18px;
+      }
+      article h5 {
+        font-size: 24px;
+      }
+      #element2 {
+        font-size: 30px;
+      }
+      /* Footer responsive two equal parts */
+      .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        text-align: center;
+      }
+
+      .footer-first {
+        grid-column: span 2; /* Portfolio title full width */
+      }
+
+      .footersecond ul,
+      .footerthird ul {
+        display: grid;
+        grid-template-columns: 1fr; /* stack links */
+        gap: 8px;
+        justify-items: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        font-size: 18px;
+      }
+      .testimonial {
+        padding: 15px;
+      }
+      article img {
+        height: 120px;
+        width: 120px;
+        margin-top: 30px;
+      }
+      blockquote {
+        font-size: 16px;
+      }
+      article h5 {
+        font-size: 20px;
+      }
+      article p {
+        font-size: 14px;
+      }
+      #element2 {
+        font-size: 24px;
+      }
+    }
+    </style>
+</head>
+<body>
+      <header>
+    <nav>
+      <div class="left">About me</div>
+    </nav>
+  </header>
+  <div class="wrapper">
+    <div class="testimonial">
+       <span id="element2"></span>
+      <article>
+        <img src="img5.jpg" alt="" srcset="">
+        <blockquote>
+        Motivated and detail-oriented BCA student with a strong foundation in computer 
+        applications and hands-on experience in web development using the PHP (HTML, CSS, JS).
+         Passionate about building scalable, user-friendly, and responsive web applications. 
+         Seeking an opportunity to apply technical skills, problem-solving abilities, 
+         and creativity in a dynamic organization while continuing to learn and grow as a 
+         full-stack web developer.
+        </blockquote>
+        <h5>Rohit Kumar Shah</h5>
+        <p>(Pursuing BCA 5th)</p>
+      </article>
+    </div>
+  </div>
+     <footer>
+    <div class="footer">
+      <div class="footer-first">
+        <h3>Rohit's Developer Portfolio</h3>
+      </div>
+      <div class="footersecond">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+      </div>
+      <div class="footerthird">
+        <ul>
+          <li><a href="#">Resume</a></li>
+          <li><a href="#">Github</a></li>
+          <li><a href="#">LinkedIn Profile</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-rights">Copyrights &#169; Thank you for visiting my portfolio page.</div>
+  </footer>
+
+     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Setup and start animation! -->
+    <script>
+         var typed = new Typed('#element2', {
+            strings: ['<i>Welcome sir</i>'],
+            loop: true,
+            typeSpeed: 130,
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatics.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: rgb(0, 0, 33);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #12123e;
+      padding: 15px 20px;
+      position: relative;
+    }
+
+    .left {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    /* NAV LINKS (desktop) */
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: rgb(114, 114, 216);
+    }
+
+    /* HAMBURGER BUTTON */
+    .menu-btn {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .menu-btn div {
+      width: 28px;
+      height: 3px;
+      background: white;
+      border-radius: 3px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #12123e;
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 10px 0;
+        display: block;
+      }
+    }
+
+    /* HERO SECTION */
+    .firstSaction {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin: 100px 0;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .firstSaction>div {
+      width: 40%;
+      min-width: 280px;
+    }
+
+    .leftSaction {
+      font-size: 2rem;
+    }
+
+    .leftSaction .buttons {
+      padding: 30px 0;
+    }
+
+    .leftSaction .btn {
+      padding: 12px 20px;
+      margin: 10px;
+      background: #1e2167;
+      color: white;
+      border: 2px solid white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .leftSaction .btn:hover {
+      background-color: rgb(0, 0, 33);
+    }
+
+    .rightSaction img {
+      width: 80%;
+      max-width: 350px;
+    }
+
+    .purple {
+      color: rgb(174, 107, 237);
+    }
+
+    #element {
+      color: rgb(174, 107, 237);
+    }
+
+    main hr {
+      border: 0;
+      background: #9c97f1;
+      height: 1.2px;
+      margin: 40px auto;
+      width: 80%;
+    }
+
+    /* EXPERIENCE SECTION */
+    .secondSaction {
+      max-width: 90vw;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .secondSaction h1 {
+      font-size: 1.9rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .text-gray {
+      color: gray;
+      text-align: center;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 30px 0;
+    }
+
+    .vertical {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 200px;
+      text-align: center;
+    }
+
+    .image-top {
+      width: 40px;
+      margin-bottom: 10px;
+    }
+
+    .vertical-title {
+      font-size: 1rem;
+      margin: 10px 0;
+    }
+
+    .vertical-desc {
+      font-size: 0.85rem;
+      color: gray;
+          text-align: left;
+    }
+    /* -------- FOOTER STYLE -------- */
+    footer {
+      background-color: #0e0e1a;
+      margin-top: 40px;
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer ul li {
+      margin: 5px 0;
+    }
+
+    .footer ul li a {
+      text-decoration: none;
+      color: white;
+    }
+
+    footer .footer-rights {
+      text-align: center;
+      color: gray;
+      padding: 12px 0;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+      }
+
+      .menu-btn {
+        display: flex;
+      }
+
+      .firstSaction {
+        flex-direction: column;
+      }
+
+      .firstSaction>div {
+        width: 80%;
+      }
+
+      /* Footer responsive two equal parts */
+      .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        text-align: center;
+      }
+
+      .footer-first {
+        grid-column: span 2;
+        /* Portfolio title full width */
+      }
+
+      .footersecond ul,
+      .footerthird ul {
+        display: grid;
+        grid-template-columns: 1fr;
+        /* stack links */
+        gap: 8px;
+        justify-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <header>
+      <nav>
+        <div class="left">Rohit's Portfolio</div>
+        <div class="menu-btn" onclick="toggleMenu()">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="project.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- HERO -->
+      <section class="firstSaction">
+        <div class="leftSaction">
+          Hi, My name is <span class="purple"> Rohit</span>
+          <div>and I am a passionate</div>
+          <span id="element"></span>
+          <div class="buttons">
+            <a href="#"><button class="btn">Download Resume</button></a>
+            <a href="#"><button class="btn">Visit Github</button></a>
+          </div>
+        </div>
+        <div class="rightSaction">
+          <img src="img1.png" alt="Profile Image">
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- EXPERIENCE -->
+      <section class="secondSaction">
+        <span class="text-gray">What I have done so far</span>
+        <h1>Work Experience</h1>
+        <div class="box">
+          <div class="vertical">
+            <img class="image-top" src="img/img-html.png" alt="">
+            <div class="vertical-title">HTML Developer</div>
+            <div class="vertical-desc">From June to December 2023, I practiced HTML by creating simple web pages and 
+              projects like portfolio sites and forms. I learned page structuring, semantic tags, and forms, building a 
+              strong foundation for further web development skills.</div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="img/img-cssi.png" alt="">
+            <div class="vertical-title">Html+Css(2023)</div>
+            <div class="vertical-desc">Along with HTML, I practiced CSS by designing responsive layouts and styling
+               portfolio projects. I learned to use selectors, colors, fonts, and flexbox to make web pages look professional
+                and adapt well to different screen sizes.</div>
+          </div>
+           <div class="vertical">
+            <img class="image-top" src="img/img-php.png" alt="">
+            <div class="vertical-title">Backend Developer</div>
+            <div class="vertical-desc">I completed a certification course in DBMS and practiced PHP for backend 
+              development. I worked on connecting databases, handling forms, and creating the backend of my 
+              portfolio, which strengthened my understanding of dynamic websites and data management.</div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="img/img-video.png" alt="">
+            <div class="vertical-title">Graphic Designing</div>
+            <div class="vertical-desc">have basic knowledge of graphic designing and can create simple posters, 
+              banners, and digital graphics. I use design tools to work with colors, typography, and layouts,
+               helping me build creative and visually appealing content for projects and presentations.</div>
+          </div>
+           <div class="vertical">
+            <img class="image-top" src="img/data-analysis.png" alt="">
+            <div class="vertical-title">Data Analysis</div>
+            <div class="vertical-desc">In 2023, I completed a Data Analysis certification course from Tata company.
+               During the course, I worked on real challenges and hands-on tasks, which helped me build skills in
+                analyzing data, finding insights, and presenting results effectively..</div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="img/img-photo.png" alt="">
+            <div class="vertical-title">Photo Editor</div>
+            <div class="vertical-desc">I have basic knowledge of photo editing and can work with simple tools
+               to enhance images, adjust colors, and create clean visuals. This skill helps me in designing portfolios
+                and preparing images for web and presentation use.</div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="img/img-video.png" alt="">
+            <div class="vertical-title">Video Editor</div>
+            <div class="vertical-desc">I have basic knowledge of video editing and can use simple tools to cut,
+               merge, and enhance videos. I am able to add text, transitions, and effects, which helps in creating
+                clear and engaging visual content for projects.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer">
+        <div class="footer-first">
+          <h3>Rohit's Developer Portfolio</h3>
+        </div>
+        <div class="footersecond">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="project.html">Projects</a></li>
+            <li><a href="contact.html">Contact Me</a></li>
+          </ul>
+        </div>
+        <div class="footerthird">
+          <ul>
+            <li><a href="#">Resume</a></li>
+            <li><a href="https://github.com/rohit-kumar-shah">Github</a></li>
+            <li><a href="https://linkedin.com/in/rohit-kumar-shah-591460332">LinkedIn Profile</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-rights">Copyrights &#169; Thank you for visiting my portfolio page.</div>
+    </footer>
+
+
+    <!-- Typed.js Animation -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed('#element', {
+        strings: ['<i>Web Developer</i>', '<i>Web Design</i>', '<i>Video Editor</i>', '<i>Photo Editor</i>'],
+        loop: true,
+        typeSpeed: 50,
+      });
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+</body>
+
+</html>
